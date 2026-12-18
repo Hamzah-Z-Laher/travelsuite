@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Travel Suite: supervisor and cleaner side by side (Demo)</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; }
+    body { height: 100vh; display: grid; grid-template-columns: minmax(0, 1fr) 430px; gap: 28px; padding: 24px; background: #0b2426; color: #dcebea; font: 15px system-ui, sans-serif; }
+    section { display: flex; flex-direction: column; gap: 12px; min-height: 0; }
+    h1 { font-size: 17px; font-weight: 600; }
+    iframe { flex: 1; width: 100%; border: 0; background: #f0f4f4; border-radius: 18px; }
+    .phone { align-items: center; }
+    .phone iframe { max-width: 400px; max-height: 820px; border: 10px solid #061516; border-radius: 44px; }
+    @media (max-width: 900px) { body { height: auto; grid-template-columns: minmax(0, 1fr); } iframe { min-height: 780px; } }
+  </style>
+</head>
+<body>
+  <section><h1>Supervisor's screen</h1><iframe src="index.html?as=sarah#/day/clean" title="Supervisor"></iframe></section>
+  <section class="phone"><h1>Cleaner's phone</h1><iframe src="index.html?as=nomsa" title="Cleaner"></iframe></section>
+</body>
+</html>
